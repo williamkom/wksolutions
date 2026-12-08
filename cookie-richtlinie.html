@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
@@ -236,9 +236,6 @@
        <a href="mailto:info@wk-solutions.de">info@wk-solutions.de</a></p>
   </div>
 
-  <!--<div class="notice">
-    ⚠️ Platzhalter-Daten – bitte vor Veröffentlichung durch Ihre echten Angaben ersetzen.
-  </div>-->
 </main>
 
 <footer>
@@ -250,13 +247,14 @@
     <a href="cookie-richtlinie.html">Cookies</a>
   </div>
 </footer>
-
 <script>
 function toggleCat(header) {
   header.classList.toggle('open');
   const body = header.nextElementSibling;
   body.classList.toggle('open');
 }
+var y = document.getElementById('year');
+if (y) y.textContent = new Date().getFullYear();
 </script>
 </body>
 </html>

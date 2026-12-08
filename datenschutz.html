@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
@@ -213,10 +213,6 @@
        Die jeweils aktuelle Version ist auf dieser Seite abrufbar.</p>
   </div>
 
-  <!-- <div class="notice">
-    ⚠️ Platzhalter-Daten – bitte vor Veröffentlichung durch Ihre echten Angaben ersetzen.
-    Diese Datenschutzerklärung ist eine Vorlage und ersetzt keine Rechtsberatung.
-  </div> -->
 </main>
 
 <footer>
@@ -228,5 +224,9 @@
     <a href="cookie-richtlinie.html">Cookies</a>
   </div>
 </footer>
+<script>
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
