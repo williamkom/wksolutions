@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de cookies – WK Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="cookie-richtlinie.html" hreflang="de" rel="alternate"/>
+<link href="cookie-richtlinie-en.html" hreflang="en" rel="alternate"/>
+<link href="cookie-richtlinie-fr.html" hreflang="fr" rel="alternate"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #F7F6F2; --bg2: #FFFFFF; --bg3: #F0EEE8;
+    --accent: #E8722A; --accent2: #C25E1C;
+    --text: #181B22; --muted: #5D6272; --border: rgba(24,27,34,0.10);
+  }
+  body { background: var(--bg); color: var(--text); font-family: 'Manrope', sans-serif; font-size: 16px; line-height: 1.7; }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 5vw;
+    background: rgba(247,246,242,0.9); backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+  }
+  .logo { font-family: 'Syne', sans-serif; font-size: 1.35rem; font-weight: 800; color: var(--text); text-decoration: none; }
+  .logo span { color: var(--accent); }
+  .back-link { color: var(--muted); text-decoration: none; font-size: 0.88rem; font-weight: 500; transition: color 0.2s; }
+  .back-link:hover { color: var(--text); }
+  main { max-width: 760px; margin: 0 auto; padding: 8rem 5vw 6rem; }
+  .page-tag { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.6rem; }
+  .page-tag::before { content: ''; display: block; width: 20px; height: 1px; background: var(--accent); }
+  h1 { font-family: 'Syne', sans-serif; font-size: 2.8rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
+  .last-updated { font-size: 0.82rem; color: var(--muted); margin-bottom: 3.5rem; }
+  .card { background: rgba(24,27,34,0.03); border: 1px solid var(--border); border-radius: 16px; padding: 2rem 2.5rem; margin-bottom: 1.5rem; }
+  h2 { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 1.2rem; color: var(--accent2); letter-spacing: -0.01em; }
+  p { color: var(--muted); font-size: 0.95rem; line-height: 1.85; margin-bottom: 0.8rem; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 600; }
+  a { color: var(--accent2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Cookie category cards */
+  .cookie-category {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+  }
+  .cookie-cat-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.1rem 1.5rem;
+    background: rgba(24,27,34,0.03);
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+  }
+  .cookie-cat-header:hover { background: rgba(24,27,34,0.04); }
+  .cookie-cat-left { display: flex; align-items: center; gap: 0.9rem; }
+  .cookie-cat-icon { font-size: 1.1rem; }
+  .cookie-cat-title { font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--text); }
+  .cookie-cat-badge {
+    font-size: 0.7rem; font-weight: 600; letter-spacing: 0.06em;
+    text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 999px;
+  }
+  .badge-required { background: rgba(94,229,138,0.12); color: #5EE58A; border: 1px solid rgba(94,229,138,0.25); }
+  .badge-optional { background: rgba(232,114,42,0.1); color: var(--accent2); border: 1px solid rgba(232,114,42,0.2); }
+  .cookie-cat-chevron { color: var(--muted); font-size: 0.8rem; transition: transform 0.2s; }
+  .cookie-cat-header.open .cookie-cat-chevron { transform: rotate(180deg); }
+  .cookie-cat-body {
+    display: none;
+    padding: 1.2rem 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  .cookie-cat-body.open { display: block; }
+  .cookie-cat-body p { margin-bottom: 1rem; }
+  .cookie-table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+  .cookie-table th { font-size: 0.75rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+  .cookie-table td { font-size: 0.82rem; color: var(--muted); padding: 0.6rem 0.8rem; border-bottom: 1px solid rgba(24,27,34,0.03); vertical-align: top; }
+  .cookie-table td strong { color: var(--text); }
+  .cookie-table tr:last-child td { border-bottom: none; }
+
+  .manage-btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: var(--accent); color: #fff;
+    padding: 0.8rem 1.6rem; border-radius: 8px;
+    text-decoration: none; font-weight: 600; font-size: 0.9rem;
+    border: none; cursor: pointer; transition: background 0.2s;
+    margin-top: 1.5rem;
+  }
+  .manage-btn:hover { background: var(--accent2); text-decoration: none; }
+
+  .notice { background: rgba(232,114,42,0.06); border: 1px solid rgba(232,114,42,0.2); border-radius: 10px; padding: 1rem 1.5rem; margin-top: 2rem; font-size: 0.85rem; color: var(--muted); }
+  footer { padding: 2.5rem 5vw; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+  footer p { font-size: 0.82rem; color: var(--muted); }
+  footer a { color: var(--muted); text-decoration: none; margin-left: 2rem; }
+  footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+<nav>
+  <a href="fr.html" class="logo">WK<span>.</span>Solutions</a>
+  <a href="fr.html" class="back-link">← Retour à l'accueil</a>
+</nav>
+
+<main>
+  <div class="page-tag">Mentions légales</div>
+  <h1>Politique de cookies</h1>
+  <p class="last-updated">État : janvier 2025 · Conformément au RGPD (UE) 2016/679 et directive ePrivacy 2002/58/CE</p>
+
+  <div class="card">
+    <h2>Que sont les cookies ?</h2>
+    <p>Les cookies sont de petits fichiers texte qui sont stockés sur votre appareil lorsque vous visitez un site web.
+       Ils permettent de sauvegarder des paramètres, d'analyser l'utilisation et d'améliorer
+       l'expérience utilisateur.</p>
+    <p>Ce site web utilise des cookies pour quatre finalités différentes, que vous pouvez consulter
+       et gérer ci-dessous. Les cookies techniquement nécessaires ne peuvent pas être désactivés, car ils
+       sont requis pour le fonctionnement du site web.</p>
+  </div>
+
+  <div class="card">
+    <h2>Catégories de cookies – Aperçu</h2>
+
+    <!-- Strictement nécessaires -->
+    <div class="cookie-category">
+      <div class="cookie-cat-header" onclick="toggleCat(this)">
+        <div class="cookie-cat-left">
+          <span class="cookie-cat-icon">🔒</span>
+          <span class="cookie-cat-title">Strictement nécessaires</span>
+          <span class="cookie-cat-badge badge-required">Toujours actifs</span>
+        </div>
+        <span class="cookie-cat-chevron">▼</span>
+      </div>
+      <div class="cookie-cat-body">
+        <p>Ces cookies sont indispensables au bon fonctionnement du site web et ne peuvent
+           pas être désactivés. Ils ne stockent aucune information personnellement identifiable.</p>
+        <table class="cookie-table">
+          <tr><th>Nom</th><th>Finalité</th><th>Durée</th></tr>
+          <tr><td><strong>wks_session</strong></td><td>Gestion de session, authentification</td><td>Session</td></tr>
+          <tr><td><strong>wks_cookie_consent</strong></td><td>Enregistre vos préférences de cookies</td><td>12 mois</td></tr>
+          <tr><td><strong>csrf_token</strong></td><td>Protection contre Cross-Site-Request-Forgery</td><td>Session</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Fonctionnels -->
+    <div class="cookie-category">
+      <div class="cookie-cat-header" onclick="toggleCat(this)">
+        <div class="cookie-cat-left">
+          <span class="cookie-cat-icon">⚙️</span>
+          <span class="cookie-cat-title">Fonctionnels</span>
+          <span class="cookie-cat-badge badge-optional">Optionnels</span>
+        </div>
+        <span class="cookie-cat-chevron">▼</span>
+      </div>
+      <div class="cookie-cat-body">
+        <p>Les cookies fonctionnels permettent des fonctionnalités étendues telles que les paramètres de langue sauvegardés,
+           les préférences utilisateur ou les formulaires pré-remplis. Sans ces cookies, certaines
+           fonctions de confort ne sont pas disponibles.</p>
+        <table class="cookie-table">
+          <tr><th>Nom</th><th>Finalité</th><th>Durée</th></tr>
+          <tr><td><strong>wks_lang</strong></td><td>Paramètre de langue sauvegardé</td><td>12 mois</td></tr>
+          <tr><td><strong>wks_theme</strong></td><td>Apparence sauvegardée (Clair/Sombre)</td><td>12 mois</td></tr>
+          <tr><td><strong>wks_prefs</strong></td><td>Préférences utilisateur individuelles</td><td>6 mois</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Performance -->
+    <div class="cookie-category">
+      <div class="cookie-cat-header" onclick="toggleCat(this)">
+        <div class="cookie-cat-left">
+          <span class="cookie-cat-icon">📊</span>
+          <span class="cookie-cat-title">Performance</span>
+          <span class="cookie-cat-badge badge-optional">Optionnels</span>
+        </div>
+        <span class="cookie-cat-chevron">▼</span>
+      </div>
+      <div class="cookie-cat-body">
+        <p>Les cookies de performance nous aident à comprendre comment les visiteurs interagissent avec le site web.
+           Nous utilisons <strong>PostHog</strong> (EU Cloud, hébergé dans l'UE) pour des
+           analyses d'utilisation anonymes – sans partage avec des tiers. Les données sont utilisées exclusivement
+           pour améliorer notre site web. Base légale : art. 6, par. 1, point a RGPD.</p>
+        <table class="cookie-table">
+          <tr><th>Nom</th><th>Fournisseur</th><th>Finalité</th><th>Durée</th></tr>
+          <tr><td><strong>ph_*_posthog</strong></td><td>PostHog (EU Cloud)</td><td>Analyse utilisateur anonyme, pages vues, événements</td><td>1 an</td></tr>
+          <tr><td><strong>ph_*_window_id</strong></td><td>PostHog</td><td>Suivi de session au cours d'une visite</td><td>Session</td></tr>
+          <tr><td><strong>ph_opt_in_out_*</strong></td><td>PostHog</td><td>Enregistre la décision d'opt-out de l'utilisateur</td><td>1 an</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Marketing -->
+    <div class="cookie-category">
+      <div class="cookie-cat-header" onclick="toggleCat(this)">
+        <div class="cookie-cat-left">
+          <span class="cookie-cat-icon">📣</span>
+          <span class="cookie-cat-title">Marketing / Tiers</span>
+          <span class="cookie-cat-badge badge-optional">Optionnels</span>
+        </div>
+        <span class="cookie-cat-chevron">▼</span>
+      </div>
+      <div class="cookie-cat-body">
+        <p>Les cookies marketing sont déposés par des tiers pour vous afficher de la publicité pertinente
+           et évaluer des campagnes. Ces cookies vous suivent sur différents sites web.
+           Base légale : art. 6, par. 1, point a RGPD – uniquement avec votre consentement explicite.</p>
+        <table class="cookie-table">
+          <tr><th>Nom</th><th>Fournisseur</th><th>Finalité</th><th>Durée</th></tr>
+          <tr><td><strong>_fbp</strong></td><td>Meta (Facebook)</td><td>Suivi de conversion</td><td>3 mois</td></tr>
+          <tr><td><strong>li_fat_id</strong></td><td>LinkedIn</td><td>Suivi de conversion</td><td>30 jours</td></tr>
+          <tr><td><strong>_gcl_au</strong></td><td>Google Ads</td><td>Conversion publicitaire</td><td>3 mois</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <button class="manage-btn" onclick="window.opener ? window.close() : history.back(); setTimeout(()=>{ if(window.wksCookieBanner) window.wksCookieBanner.open(); }, 300);">
+      ⚙️ Gérer les préférences de cookies
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>Vos droits & Droit de rétractation</h2>
+    <p>Vous pouvez révoquer votre consentement à tout moment avec effet pour l'avenir en accédant
+       à nos paramètres de cookies via le bouton ci-dessus ou le lien dans le pied de page de ce site web.</p>
+    <p>Par ailleurs, vous pouvez supprimer ou bloquer les cookies dans votre navigateur à tout moment.
+       Veuillez noter que cela peut limiter la fonctionnalité du site web.</p>
+    <p>Pour plus d'informations sur le traitement des données, consultez notre
+       <a href="datenschutz-fr.html">Politique de confidentialité</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Responsable du traitement</h2>
+    <p><strong>William Basilien Kom Fotso · WK Solutions</strong><br>
+       Am Alten Gericht 5, 52477 Alsdorf<br>
+       <a href="mailto:info@wk-solutions.de">info@wk-solutions.de</a></p>
+  </div>
+
+  <!--<div class="notice">
+    ⚠️ Données de remplacement – veuillez les remplacer par vos vraies données avant la publication.
+  </div>-->
+</main>
+
+<footer>
+  <p>© 2025 WK Solutions · Entreprise individuelle</p>
+  <div>
+    <a href="impressum-fr.html">Mentions légales</a>
+    <a href="datenschutz-fr.html">Confidentialité</a>
+    <a href="agb-fr.html">CGV</a>
+    <a href="cookie-richtlinie-fr.html">Cookies</a>
+  </div>
+</footer>
+
+<script>
+function toggleCat(header) {
+  header.classList.toggle('open');
+  const body = header.nextElementSibling;
+  body.classList.toggle('open');
+}
+</script>
+</body>
+</html>
