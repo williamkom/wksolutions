@@ -1,292 +1,376 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#070b16" name="theme-color"/><meta content="Three products. Three real-world challenges. One mission: make complex work simple, intelligent, and effective." name="description"/><meta content="website" property="og:type"/><meta content="WK Solutions — Find your next advantage." property="og:title"/><meta content="Three products. Three real-world challenges. One mission: make complex work simple, intelligent, and effective." property="og:description"/><title>WK Solutions — Find your next advantage.</title><style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{--bg:#070b16;--panel:#101727;--panel2:#151e31;--border:#273247;--ink:#f4f6fc;--muted:#a9b4cd;--mint:#83f7c4;--purple:#a99dff;--gold:#ffca87;--immo:var(--purple);--immo-2:#7567dc;font-family:'DM Sans',sans-serif;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}::selection{background:var(--mint);color:#070b16}.shell{max-width:1240px;margin:auto;padding:0 28px}.topnav{height:78px;position:sticky;top:0;background:#080d1ae9;backdrop-filter:blur(20px);z-index:100;border-bottom:1px solid #ffffff13}.navinner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-family:'Space Grotesk',sans-serif;font-size:1.42rem;font-weight:700;letter-spacing:-.06em;white-space:nowrap}.logo span{color:var(--mint)}.nav-links{display:flex;align-items:center;gap:28px}.nav-links>a{font-size:.86rem;color:#c7d1e3}.nav-links>a:hover{color:var(--mint)}.nav-links .nav-cta{background:var(--mint);color:#07131a;border-radius:12px;padding:12px 18px;font-weight:700}.lang-switch{display:flex;gap:3px;padding:4px;background:#ffffff0a;border:1px solid #ffffff14;border-radius:10px}.lang-switch a{font-size:.72rem;padding:4px 8px;border-radius:7px;color:var(--muted)}.lang-switch .active{background:#fff;color:#0c1425}.nav-burger{display:none;background:none;border:1px solid var(--border);color:white;padding:8px 12px;border-radius:9px}.mobile-menu{display:none}.hero{position:relative;padding:100px 0 36px;overflow:hidden}.hero:before{content:'';position:absolute;width:650px;height:650px;border-radius:50%;background:#6054d040;filter:blur(140px);right:-260px;top:-250px;pointer-events:none}.eyebrow,.kicker,.card-kicker{font-size:.71rem;letter-spacing:.15em;font-weight:700;text-transform:uppercase}.eyebrow{color:var(--mint);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:25px;height:2px;background:var(--mint)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.055em}h1{font-size:clamp(3.6rem,7.7vw,7.75rem);line-height:.99;margin:24px 0 27px;max-width:1020px}h1 i{font-style:normal;background:linear-gradient(90deg,#83f7c4 0%,#91d6fe 48%,#bc9fff 95%);color:transparent;background-clip:text}.hero-intro{max-width:620px;color:#b8c3d5;font-size:1.1rem}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:28px 0 50px}.button{display:inline-flex;align-items:center;justify-content:center;gap:11px;border-radius:13px;padding:15px 21px;font-weight:700;font-size:.9rem;transition:transform .2s,background .2s}.button:hover{transform:translateY(-3px)}.button.primary{background:var(--mint);color:#0a1a1d}.button.ghost{border:1px solid #5a6580;background:#ffffff09}.hero-stripe{display:flex;gap:13px;color:#b0bbcd;align-items:center;border-top:1px solid #ffffff1c;padding-top:20px;font-size:.78rem;letter-spacing:.09em}.hero-stripe b{color:var(--mint)}.sec{padding:100px 0}.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.kicker{color:var(--mint);margin-bottom:14px}.sec h2{font-size:clamp(2.3rem,4.4vw,4.35rem);line-height:1.09;margin-bottom:14px}.sec-intro{max-width:430px;color:var(--muted);margin:0}.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.product-card{border:1px solid #ffffff26;border-radius:24px;padding:20px;position:relative;min-width:0;background:linear-gradient(145deg,#1a2038,#0b1121);display:flex;flex-direction:column;transition:transform .3s,border-color .3s,box-shadow .3s}.product-card:hover{transform:translateY(-8px);border-color:var(--tint);box-shadow:0 24px 90px #0007}.product-card.p1{--tint:#bc9dff;--soft:#9a73e42a}.product-card.p2{--tint:#83f7c4;--soft:#2bbf8930}.product-card.p3{--tint:#ffca87;--soft:#e9ab6130}.product-view{height:210px;background:radial-gradient(ellipse at 70% 0%,var(--soft),transparent 65%),#0a1020;border:1px solid #ffffff17;border-radius:16px;overflow:hidden;position:relative;padding:17px;display:flex;flex-direction:column;justify-content:space-between}.screen-header{display:flex;align-items:center;justify-content:space-between;color:#8e9db8;font-size:.66rem;font-weight:600}.screen-dots{display:flex;gap:4px}.screen-dots i{width:6px;height:6px;background:#56617c;border-radius:50%}.screen-title{font-size:.78rem;color:white;font-weight:700;line-height:1.3}.fake-chart{display:flex;align-items:end;gap:10px;height:68px}.fake-chart span{display:block;flex:1;height:var(--h);background:linear-gradient(0deg,var(--tint),#ffffff2f);border-radius:5px 5px 0 0;opacity:.85}.screen-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}.screen-metrics>div{padding:10px;border:1px solid #ffffff15;border-radius:9px;background:#ffffff0a}.screen-metrics small{display:block;font-size:.61rem;color:#a9b4c9}.screen-metrics strong{display:block;color:var(--tint);font-size:.87rem;letter-spacing:-.02em;white-space:nowrap}.product-badge{font-size:.65rem;letter-spacing:.13em;color:var(--tint);font-weight:800;margin:23px 0 12px}.product-card h3{font-size:clamp(1.5rem,2.1vw,2rem);line-height:1.1;margin-bottom:10px}.product-tag{color:#e9edfa;font-size:.93rem;font-weight:700;min-height:48px}.product-desc{color:var(--muted);font-size:.83rem;line-height:1.75}.features{padding:0;margin:5px 0 22px;list-style:none;color:#ced7e7;font-size:.8rem}.features li{margin:6px 0;display:flex;align-items:center;gap:9px}.features li:before{content:'↗';color:var(--tint);font-weight:700}.product-link{margin-top:auto;border-top:1px solid #ffffff22;padding:20px 2px 5px;display:flex;align-items:center;justify-content:space-between;color:var(--tint);font-size:.86rem;font-weight:800}.product-link span{font-size:1.35rem}.wide-panel{border:1px solid #ffffff1c;border-radius:30px;background:radial-gradient(ellipse at 100% 0%,#3e4f9e42,transparent 50%),linear-gradient(145deg,#152139,#0b1222);padding:clamp(25px,5vw,65px);margin-top:28px;display:grid;grid-template-columns:1fr .65fr;align-items:center;gap:50px}.wide-panel h3{font-size:clamp(2rem,3.5vw,3.4rem);line-height:1.12;margin:12px 0}.wide-panel p{color:var(--muted)}.orb{width:min(100%,280px);aspect-ratio:1;border-radius:40px;justify-self:center;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#9affd1,#6c78e5 45%,#261f52 79%);box-shadow:0 0 100px #83f7c426;transform:rotate(-12deg)}.orb span{font-family:'Space Grotesk';font-size:2.5rem;font-weight:700;color:#fff;transform:rotate(12deg)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service-item{padding:28px;border:1px solid var(--border);border-radius:18px;background:#111929}.service-item small{color:var(--mint);font-weight:700}.service-item h3{font-size:1.32rem;margin:24px 0 10px}.service-item p{color:var(--muted);font-size:.87rem;margin:0}.about{border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12;background:#0d1525}.about-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:90px;align-items:center}.about p{color:var(--muted);font-size:1.02rem}.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{padding:25px;border:1px solid var(--border);background:#151f32;border-radius:17px}.stat strong{font-family:'Space Grotesk';font-size:2rem;display:block;color:var(--mint)}.stat span{color:#bfcae0;font-size:.75rem}.contact-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:55px;align-items:start}.contact-card{border:1px solid var(--border);background:#121b2e;padding:30px;border-radius:23px}.contact-detail{margin:22px 0;color:var(--muted)}.contact-detail strong{display:block;color:#fff}.contact-form-box form{display:block}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.form-group{margin:0 0 17px}.form-group label{display:block;margin-bottom:7px;color:#d8e3f4;font-size:.81rem;font-weight:700}.form-group input:not([type=checkbox]),.form-group select,.form-group textarea{width:100%;border:1px solid #3b4862;color:#fff;background:#0a1222;border-radius:11px;padding:13px;outline:none}.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--mint)}.form-group textarea{min-height:130px;resize:vertical}.form-group select option{background:#101727}.form-group input[type=checkbox]{accent-color:var(--mint)}.form-group a{color:var(--mint)!important}.field-error{color:#ffb1ad;font-size:.75rem;display:block}.btn-submit{border:0;background:var(--mint);color:#092017;border-radius:11px;font-weight:800;padding:15px 25px;width:100%}.form-success{display:none;border:1px solid #64c7a0;background:#18372e;border-radius:15px;padding:22px;margin-top:14px}.form-success.show{display:block}footer{border-top:1px solid #ffffff25;padding:28px max(28px,calc((100vw - 1184px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--muted);font-size:.75rem}footer p{margin:0}.footer-links{display:flex;gap:16px;flex-wrap:wrap}.footer-links a:hover{color:var(--mint)}#cookieBanner{display:none;position:fixed;bottom:20px;right:20px;max-width:min(520px,calc(100% - 40px));padding:22px;background:#172238;border:1px solid #46526b;border-radius:20px;box-shadow:0 20px 90px #000b;z-index:900;font-size:.82rem}#cookieBanner.show{display:block}.cb-top{display:flex;justify-content:space-between;gap:12px}.cb-title{font-weight:800;font-size:1.02rem}.cb-text{color:var(--muted);margin-top:8px}.cb-text a{color:var(--mint)}.cb-close{border:none;background:none;color:white}.cb-categories{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0}.cb-cat{padding:7px 10px;border:1px solid var(--border);border-radius:9px}.cb-cat-label{font-size:.76rem}.cb-cat-sub{color:var(--muted);display:block;font-size:.66rem}.cb-actions{display:flex;flex-wrap:wrap;gap:7px}.cb-btn{padding:9px 11px;border:1px solid #52607b;border-radius:9px;background:#ffffff09;color:white;font-size:.74rem}.cb-btn-accept{background:var(--mint);color:#081d19;border:0;font-weight:800}.cb-reopen{position:fixed;bottom:14px;left:14px;z-index:899;border:1px solid var(--border);color:white;background:#132039;border-radius:40px;padding:10px 15px;font-size:.75rem;display:none}.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s,transform .65s}.reveal.in{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.product-card,.button{transition:none}}@media(max-width:900px){.product-grid{grid-template-columns:1fr 1fr}.product-card:last-child{grid-column:span 2}.nav-links{gap:13px}.nav-links>a{font-size:.75rem}.about-inner{gap:30px}.contact-grid{gap:25px}}@media(max-width:680px){.shell{padding:0 19px}.topnav{height:68px}.nav-links{display:none}.nav-burger{display:block}.mobile-menu{position:fixed;inset:68px 0 0;background:#0a1020;z-index:99;flex-direction:column;gap:12px;padding:32px 24px}.mobile-menu.open{display:flex}.mobile-menu>a{padding:12px;border-bottom:1px solid var(--border);font-weight:700}.mobile-menu .lang-switch{align-self:start;margin-top:20px}.hero{padding:80px 0 32px}h1{font-size:clamp(3.4rem,12vw,5.4rem)}.sec{padding:65px 0}.sec-head{display:block}.sec-intro{margin-top:12px}.product-grid,.service-grid,.wide-panel,.about-inner,.contact-grid{grid-template-columns:1fr}.product-card:last-child{grid-column:auto}.product-view{height:205px}.wide-panel{gap:20px}.orb{width:160px;border-radius:24px}.orb span{font-size:1.5rem}.form-row{grid-template-columns:1fr}footer{flex-direction:column;align-items:flex-start;padding:28px 19px}.hero-stripe{flex-wrap:wrap}}
-:target{scroll-margin-top:90px}
-.nav-burger:focus-visible,.button:focus-visible,.product-link:focus-visible,.nav-links a:focus-visible,.lang-switch a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important}}
-</style><meta content="en_US" property="og:locale"/><link href="index.html" hreflang="de" rel="alternate"/><link href="en.html" hreflang="en" rel="alternate"/><link href="fr.html" hreflang="fr" rel="alternate"/></head><body><nav aria-label="Main navigation" class="topnav"><div class="shell navinner"><a class="logo" href="#top">WK<span>·</span>Solutions</a><div class="nav-links"><a href="#produkte">Products</a><a href="#leistungen">Expertise</a><a href="#ueber-uns">About</a><div class="lang-switch"><a aria-label="DE" class="" href="index.html" hreflang="de" lang="de">DE</a><a aria-current="page" aria-label="EN" class="active" href="en.html" hreflang="en" lang="en">EN</a><a aria-label="FR" class="" href="fr.html" hreflang="fr" lang="fr">FR</a></div><a class="nav-cta" href="#kontakt">Contact ↗</a></div><button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" class="nav-burger" id="navBurger" type="button">☰</button></div></nav><div aria-label="Main navigation" class="mobile-menu" id="mobileMenu"><a href="#produkte">Products</a><a href="#leistungen">Expertise</a><a href="#ueber-uns">About</a><a href="#kontakt">Contact</a><div class="lang-switch"><a aria-label="DE" class="" href="index.html" hreflang="de" lang="de">DE</a><a aria-current="page" aria-label="EN" class="active" href="en.html" hreflang="en" lang="en">EN</a><a aria-label="FR" class="" href="fr.html" hreflang="fr" lang="fr">FR</a></div></div><main><header class="hero" id="top"><div class="shell"><div class="eyebrow">DIGITAL PRODUCT STUDIO · MADE IN GERMANY</div><h1>Software that<br/><i>moves ideas</i><br/>forward.</h1><p class="hero-intro">Three products. Three real-world challenges. One mission: make complex work simple, intelligent, and effective.</p><div class="actions"><a class="button primary" href="#produkte">Explore our products <span>↘</span></a><a class="button ghost" href="#kontakt">Discuss your project ↗</a></div><div class="hero-stripe"><b>●</b> IMMO ANALYZER <span>✦</span> SOLARDIM PRO <span>✦</span> SCHOOL MANAGEMENT SYSTEM</div></div></header><section class="sec" id="produkte"><div class="shell"><div class="sec-head reveal"><div><div class="kicker">OUR SOFTWARE</div><h2>Find your next advantage.</h2></div><p class="sec-intro">Tools built to deliver real outcomes, not just feature checklists.</p></div><div class="product-grid"><article class="product-card p1 reveal" id="product-1"><div aria-label="Investment analysis" class="product-view" role="img"><div class="screen-header"><span class="screen-dots"><i></i><i></i><i></i></span><span>Immo Analyzer</span></div><div class="screen-title">Investment analysis</div><div aria-hidden="true" class="fake-chart"><span style="--h:35%"></span><span style="--h:68%"></span><span style="--h:49%"></span><span style="--h:87%"></span><span style="--h:58%"></span><span style="--h:100%"></span></div><div class="screen-metrics"><div><small>Net return</small><strong>5.8%</strong></div><div><small>Monthly cash flow</small><strong>+ €248 / month</strong></div></div></div><div class="product-badge">REAL ESTATE · LIVE</div><h3>Immo Analyzer</h3><div class="product-tag">Invest with clearer numbers.</div><p class="product-desc">Analyze German property investments with financing, taxes, cash flow and property comparisons in one place.</p><ul class="features"><li>Cash flow and net yield</li><li>Financing and tax depreciation</li><li>Property comparison</li></ul><a class="product-link" href="https://immo-analyzer.com/" rel="noopener" target="_blank">Explore Immo Analyzer<span aria-hidden="true">↗</span></a></article><article class="product-card p2 reveal" id="product-2"><div aria-label="System sizing" class="product-view" role="img"><div class="screen-header"><span class="screen-dots"><i></i><i></i><i></i></span><span>SolarDim Pro</span></div><div class="screen-title">System sizing</div><div aria-hidden="true" class="fake-chart"><span style="--h:56%"></span><span style="--h:82%"></span><span style="--h:39%"></span><span style="--h:92%"></span><span style="--h:76%"></span><span style="--h:66%"></span></div><div class="screen-metrics"><div><small>Estimated yield</small><strong>14.2 MWh</strong></div><div><small>Configuration</small><strong>12 kWp · Hybrid</strong></div></div></div><div class="product-badge">SOLAR ENERGY · LIVE</div><h3>SolarDim Pro</h3><div class="product-tag">Design. Simulate. Decide.</div><p class="product-desc">Engineer reliable solar systems from energy needs through technical reports and professional quotations.</p><ul class="features"><li>Off-grid, hybrid and backup</li><li>Batteries, inverters and protection</li><li>Scenarios and reports</li></ul><a class="product-link" href="https://app.solardim.app/?lang=en" rel="noopener" target="_blank">Try SolarDim Pro<span aria-hidden="true">↗</span></a></article><article class="product-card p3 reveal" id="school-management"><div aria-label="School overview" class="product-view" role="img"><div class="screen-header"><span class="screen-dots"><i></i><i></i><i></i></span><span>School Management System</span></div><div class="screen-title">School overview</div><div aria-hidden="true" class="fake-chart"><span style="--h:68%"></span><span style="--h:52%"></span><span style="--h:84%"></span><span style="--h:66%"></span><span style="--h:98%"></span><span style="--h:73%"></span></div><div class="screen-metrics"><div><small>Enrolled students</small><strong>1,248</strong></div><div><small>Payments tracked</small><strong>96%</strong></div></div></div><div class="product-badge">EDUCATION · NEW</div><h3>School Management System</h3><div class="product-tag">A better organized school.</div><p class="product-desc">Simplify enrollment, grades, staff management and payment tracking, including on a local server.</p><ul class="features"><li>Students, classes and reports</li><li>Payments and receipts</li><li>On-premises operation</li></ul><a class="product-link" data-contact-subject="School Management System" href="#kontakt">Request a demo<span aria-hidden="true">↗</span></a></article></div><div class="wide-panel reveal"><div><div class="kicker">WK SOLUTIONS · BUILT FOR REAL WORK</div><h3>From problem to solution, without unnecessary complexity.</h3><p>We design, build and evolve practical software shaped around real business needs.</p><a class="button ghost" href="#leistungen">Expertise ↗</a></div><div aria-hidden="true" class="orb"><span>WK.</span></div></div></div></section><section class="sec" id="leistungen"><div class="shell"><div class="sec-head reveal"><div><div class="kicker">BEYOND SOFTWARE</div><h2>From idea to working product.</h2></div><p class="sec-intro">We design, build and evolve practical software shaped around real business needs.</p></div><div class="service-grid"><article class="service-item reveal"><small>01 / 03</small><h3>SaaS development</h3><p>Custom web apps, product UX, architecture and integrations.</p></article><article class="service-item reveal"><small>02 / 03</small><h3>IT solutions</h3><p>Automation, business interfaces and modernizing workflows.</p></article><article class="service-item reveal"><small>03 / 03</small><h3>Maintenance &amp; growth</h3><p>Continuous improvement, reliability and technical support.</p></article></div></div></section><section class="sec about" id="ueber-uns"><div class="shell about-inner"><div class="reveal"><div class="kicker">WK SOLUTIONS</div><h2>Technology with a clear purpose.</h2><p>WK Solutions creates its own products and supports organizations through digital transformation. Our approach prioritizes clarity, performance and real-world value.</p></div><div class="about-stats reveal"><div class="stat"><strong>03</strong><span>Languages</span></div><div class="stat"><strong>DE · EN · FR</strong><span>Product engineering</span></div><div class="stat"><strong>SaaS</strong><span>Location</span></div><div class="stat"><strong>EU</strong><span>Alsdorf, Germany</span></div></div></div></section><section class="sec" id="kontakt"><div class="shell contact-grid"><div class="reveal"><div class="kicker">Contact</div><h2>Tell us about your next idea.</h2><p class="sec-intro">Questions about a product, a project or a potential partnership? Get in touch.</p><div class="contact-detail"><strong>EMAIL</strong><a href="mailto:contact@wksolutions.app">contact@wksolutions.app</a></div><div class="contact-detail"><strong>LOCATION</strong>Alsdorf, Germany</div><div class="contact-detail"><strong>RESPONSE TIME</strong>Usually within 24 hours</div></div><div class="contact-card reveal"><div class="contact-form-box reveal">
-<form action="/api/contact" id="contactForm" method="POST" novalidate="">
-<div class="form-row">
-<div class="form-group">
-<label for="fname">First name <span aria-label="required">*</span></label>
-<input aria-required="true" autocomplete="given-name" id="fname" name="firstName" placeholder="John" required="" type="text"/>
-<span aria-live="polite" class="field-error" id="fname-error" role="alert"></span>
-</div>
-<div class="form-group">
-<label for="lname">Last name <span aria-label="required">*</span></label>
-<input aria-required="true" autocomplete="family-name" id="lname" name="lastName" placeholder="Doe" required="" type="text"/>
-<span aria-live="polite" class="field-error" id="lname-error" role="alert"></span>
-</div>
-</div>
-<div class="form-group">
-<label for="email">Email address <span aria-label="required">*</span></label>
-<input aria-required="true" autocomplete="email" id="email" name="email" placeholder="john@example.com" required="" type="email"/>
-<span aria-live="polite" class="field-error" id="email-error" role="alert"></span>
-</div>
-<div class="form-group">
-<label for="company">Company</label>
-<input autocomplete="organization" id="company" name="company" placeholder="Example Ltd. (optional)" type="text"/>
-</div>
-<div class="form-group">
-<label for="subject">Subject <span aria-label="required">*</span></label>
-<select aria-required="true" id="subject" name="subject" required="">
-<option disabled="" selected="" value="">Please select …</option>
-<option value="SaaS-Entwicklung">SaaS development</option>
-<option value="IT-Dienstleistung">IT services</option>
-<option value="Immo Analyzer Feedback">Immo Analyzer – feedback</option>
-<option value="SolarDim Pro Feedback">SolarDim Pro – feedback</option>
-<option value="School Management System">School Management System – information</option>
-<option value="Kooperation">Partnership enquiry</option>
-<option value="Sonstiges">Other</option>
-</select>
-<span aria-live="polite" class="field-error" id="subject-error" role="alert"></span>
-</div>
-<div class="form-group">
-<label for="message">Message <span aria-label="required">*</span></label>
-<textarea aria-required="true" id="message" name="message" placeholder="Briefly describe your request …" required=""></textarea>
-<span aria-live="polite" class="field-error" id="message-error" role="alert"></span>
-</div>
-<div class="form-group">
-<input aria-required="true" id="privacy" name="privacy" required="" style="width:auto" type="checkbox"/>
-<label for="privacy" style="display:inline;font-weight:400;font-size:0.82rem;color:var(--muted)">
-            I have read the <a href="datenschutz.html" rel="noopener" style="color:var(--immo)" target="_blank">privacy policy</a>
-            and agree to the processing of my data to handle my request. <span style="color:var(--immo)">*</span>
-</label>
-<span aria-live="polite" class="field-error" id="privacy-error" role="alert"></span>
-</div>
-<button class="btn-submit" id="submitBtn" type="submit">Send message</button>
-</form>
-<div aria-live="polite" class="form-success" id="formSuccess" role="status">
-<div aria-hidden="true" class="success-icon">✓</div>
-<h3>Thank you!</h3>
-<p>Your message has been sent successfully. We will get back to you shortly.</p>
-</div>
-</div></div></div></section></main><footer><p>© <span id="year">2026</span> WK Solutions. All rights reserved.</p><div class="footer-links"><a href="impressum-en.html">Legal notice</a><a href="datenschutz-en.html">Privacy</a><a href="agb-en.html">Terms</a><a href="cookie-richtlinie-en.html">Cookies</a></div></footer><div aria-labelledby="cookie-title" aria-modal="false" id="cookieBanner" role="dialog">
-<div class="cb-top">
-<div>
-<div class="cb-title" id="cookie-title">🍪 Cookie settings</div>
-<div class="cb-text">
-        This website uses cookies for analytics and essential functions.
-        See our <a href="cookie-richtlinie-en.html">cookie policy</a> for details.
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b16">
+  <title>WK Solutions — Find your next advantage.</title>
+  <meta name="description" content="Three products. Three real-world challenges. One mission: make complex work simple, intelligent, and effective.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="WK Solutions — Find your next advantage.">
+  <meta property="og:description" content="Three products. Three real-world challenges. One mission: make complex work simple, intelligent, and effective.">
+  <link rel="alternate" hreflang="de" href="index.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="fr" href="fr.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="cookies.css">
+  <script defer src="site.js"></script>
+  <script defer src="home.js"></script>
+  <script defer src="cookies.js"></script>
+</head>
+<body>
+<nav class="topnav" aria-label="Main navigation">
+  <div class="shell navinner">
+    <a class="logo" href="#top" aria-label="WK Solutions · Home">WK<span>·</span>Solutions</a>
+    <div class="nav-links" id="mobileMenu">
+      <a href="#produkte">Products</a>
+      <a href="#leistungen">Expertise</a>
+      <a href="#ueber-uns">About</a>
+      <a class="nav-cta" href="#kontakt">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Choose language">
+      <a href="index.html" hreflang="de" lang="de" aria-label="Deutsch" title="Deutsch">DE</a>
+      <a href="en.html" hreflang="en" lang="en" aria-label="English" title="English" aria-current="page">EN</a>
+      <a href="fr.html" hreflang="fr" lang="fr" aria-label="Français" title="Français">FR</a>
+    </div>
+    <button class="nav-burger" type="button" id="navBurger" hidden aria-controls="mobileMenu" aria-expanded="false"
+            aria-label="Open menu" data-open="Open menu" data-close="Close menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path class="menu-icon" d="M3 5h18M3 12h18M3 19h18"/>
+        <path class="close-icon" d="M5 5l14 14M19 5L5 19"/>
+      </svg>
+    </button>
+  </div>
+</nav>
+
+<main>
+  <header class="hero" id="top">
+    <div class="shell">
+      <div class="eyebrow">DIGITAL PRODUCT STUDIO · MADE IN GERMANY</div>
+      <h1>Software that<br><i>moves ideas</i><br>forward.</h1>
+      <p class="hero-intro">Three products. Three real-world challenges. One mission: make complex work simple, intelligent, and effective.</p>
+      <div class="actions">
+        <a class="button primary" href="#produkte">Explore our products <span>↘</span></a>
+        <a class="button ghost" href="#kontakt">Discuss your project ↗</a>
       </div>
-</div>
-<button aria-label="Close cookie banner" class="cb-close" onclick="window.cookieManager.closeBanner()">✕</button>
-</div>
-<div class="cb-categories">
-<div class="cb-cat cb-cat-required">
-<input checked="" disabled="" id="cb-essential" type="checkbox"/>
-<label class="cb-cat-label" for="cb-essential">
-        Essential
-        <span class="cb-cat-sub">Required</span>
-</label>
-</div>
-<div class="cb-cat">
-<input id="cb-analytics" type="checkbox"/>
-<label class="cb-cat-label" for="cb-analytics">
-        Analytics
-        <span class="cb-cat-sub">Optional</span>
-</label>
-</div>
-<div class="cb-cat">
-<input id="cb-marketing" type="checkbox"/>
-<label class="cb-cat-label" for="cb-marketing">
-        Marketing
-        <span class="cb-cat-sub">Optional</span>
-</label>
-</div>
-<div class="cb-cat">
-<input id="cb-preferences" type="checkbox"/>
-<label class="cb-cat-label" for="cb-preferences">
-        Preferences
-        <span class="cb-cat-sub">Optional</span>
-</label>
-</div>
-</div>
-<div class="cb-actions">
-<button class="cb-btn cb-btn-accept" onclick="window.cookieManager.acceptAll()">Accept all</button>
-<button class="cb-btn" onclick="window.cookieManager.saveSelection()">Save settings</button>
-<button class="cb-btn" onclick="window.cookieManager.declineAll()">Essential only</button>
-</div>
-</div><button aria-label="Open cookie settings again" class="cb-reopen" id="cbReopen" onclick="window.cookieManager.openBanner()">🍪 Cookies</button><script>
-(function () {
-  'use strict';
+      <div class="hero-stripe"><b>●</b> IMMO ANALYZER <span>✦</span> SOLARDIM PRO <span>✦</span> SCHOOL MANAGEMENT SYSTEM</div>
+    </div>
+  </header>
+  <section class="sec" id="produkte">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <div>
+          <div class="kicker">OUR SOFTWARE</div>
+          <h2>Find your next advantage.</h2>
+        </div>
+        <p class="sec-intro">Tools built to deliver real outcomes, not just feature checklists.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card p1 reveal" id="product-1">
+          <div aria-label="Investment analysis. Net yield 5.8%. Monthly cash flow + €248 / month" class="product-view" role="img">
+            <div class="screen-header">
+              <span class="screen-dots"><i></i><i></i><i></i></span>
+              <span>Immo Analyzer</span>
+            </div>
+            <div class="screen-title">Investment analysis</div>
+            <div aria-hidden="true" class="fake-chart">
+              <span style="--h:35%"></span>
+              <span style="--h:68%"></span>
+              <span style="--h:49%"></span>
+              <span style="--h:87%"></span>
+              <span style="--h:58%"></span>
+              <span style="--h:100%"></span>
+            </div>
+            <div class="screen-metrics">
+              <div>
+                <small>Net yield</small>
+                <strong>5.8%</strong>
+              </div>
+              <div>
+                <small>Monthly cash flow</small>
+                <strong>+ €248 / month</strong>
+              </div>
+            </div>
+          </div>
+          <div class="product-badge">REAL ESTATE · LIVE</div>
+          <h3>Immo Analyzer</h3>
+          <div class="product-tag">Invest with clearer numbers.</div>
+          <p class="product-desc">Analyze German property investments with financing, taxes, cash flow and property comparisons in one place.</p>
+          <ul class="features">
+            <li>Cash flow and net yield</li>
+            <li>Financing and tax depreciation</li>
+            <li>Property comparison</li>
+          </ul>
+          <a class="product-link" href="https://immo-analyzer.com/" rel="noopener" target="_blank">Explore Immo Analyzer<span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="product-card p2 reveal" id="product-2">
+          <div aria-label="System sizing. Estimated yield 14.2 MWh. Configuration 12 kWp · Hybrid" class="product-view" role="img">
+            <div class="screen-header">
+              <span class="screen-dots"><i></i><i></i><i></i></span>
+              <span>SolarDim Pro</span>
+            </div>
+            <div class="screen-title">System sizing</div>
+            <div aria-hidden="true" class="fake-chart">
+              <span style="--h:56%"></span>
+              <span style="--h:82%"></span>
+              <span style="--h:39%"></span>
+              <span style="--h:92%"></span>
+              <span style="--h:76%"></span>
+              <span style="--h:66%"></span>
+            </div>
+            <div class="screen-metrics">
+              <div>
+                <small>Estimated yield</small>
+                <strong>14.2 MWh</strong>
+              </div>
+              <div>
+                <small>Configuration</small>
+                <strong>12 kWp · Hybrid</strong>
+              </div>
+            </div>
+          </div>
+          <div class="product-badge">SOLAR ENERGY · LIVE</div>
+          <h3>SolarDim Pro</h3>
+          <div class="product-tag">Design. Simulate. Decide.</div>
+          <p class="product-desc">Engineer reliable solar systems from energy needs through technical reports and professional quotations.</p>
+          <ul class="features">
+            <li>Off-grid, hybrid and backup</li>
+            <li>Batteries, inverters and protection</li>
+            <li>Scenarios and reports</li>
+          </ul>
+          <a class="product-link" href="https://app.solardim.app/?lang=en" rel="noopener" target="_blank">Try SolarDim Pro<span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="product-card p3 reveal" id="school-management">
+          <div aria-label="School overview. Enrolled students 1,248. Payments tracked 96%" class="product-view" role="img">
+            <div class="screen-header">
+              <span class="screen-dots"><i></i><i></i><i></i></span>
+              <span>School Management System</span>
+            </div>
+            <div class="screen-title">School overview</div>
+            <div aria-hidden="true" class="fake-chart">
+              <span style="--h:68%"></span>
+              <span style="--h:52%"></span>
+              <span style="--h:84%"></span>
+              <span style="--h:66%"></span>
+              <span style="--h:98%"></span>
+              <span style="--h:73%"></span>
+            </div>
+            <div class="screen-metrics">
+              <div>
+                <small>Enrolled students</small>
+                <strong>1,248</strong>
+              </div>
+              <div>
+                <small>Payments tracked</small>
+                <strong>96%</strong>
+              </div>
+            </div>
+          </div>
+          <div class="product-badge">EDUCATION · NEW</div>
+          <h3>School Management System</h3>
+          <div class="product-tag">A better organized school.</div>
+          <p class="product-desc">Simplify enrollment, grades, staff management and payment tracking, including on a local server.</p>
+          <ul class="features">
+            <li>Students, classes and report cards</li>
+            <li>Payments and receipts</li>
+            <li>On-premises operation</li>
+          </ul>
+          <a class="product-link" data-contact-subject="School Management System" href="#kontakt">Request a demo<span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="wide-panel reveal">
+        <div>
+          <div class="kicker">WK SOLUTIONS · BUILT FOR REAL WORK</div>
+          <h3>From problem to solution, without unnecessary complexity.</h3>
+          <p>We design, build and evolve practical software shaped around real business needs.</p>
+          <a class="button ghost" href="#leistungen">Expertise ↗</a>
+        </div>
+        <div aria-hidden="true" class="orb">
+          <span>WK.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="leistungen">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <div>
+          <div class="kicker">BEYOND SOFTWARE</div>
+          <h2>From idea to working product.</h2>
+        </div>
+        <p class="sec-intro">We design, build and evolve practical software shaped around real business needs.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-item reveal">
+          <small>01 / 03</small>
+          <h3>SaaS development</h3>
+          <p>Custom web apps, product UX, architecture and integrations.</p>
+        </article>
+        <article class="service-item reveal">
+          <small>02 / 03</small>
+          <h3>IT solutions</h3>
+          <p>Automation, business interfaces and modernizing workflows.</p>
+        </article>
+        <article class="service-item reveal">
+          <small>03 / 03</small>
+          <h3>Maintenance &amp; growth</h3>
+          <p>Continuous improvement, reliability and technical support.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="sec about" id="ueber-uns">
+    <div class="shell about-inner">
+      <div class="reveal">
+        <div class="kicker">WK SOLUTIONS</div>
+        <h2>Technology with a clear purpose.</h2>
+        <p>WK Solutions creates its own products and supports organizations through digital transformation. Our approach prioritizes clarity, performance and real-world value.</p>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat">
+          <strong>03</strong>
+          <span>Products</span>
+        </div>
+        <div class="stat">
+          <strong>DE · EN · FR</strong>
+          <span>Languages</span>
+        </div>
+        <div class="stat">
+          <strong>SaaS</strong>
+          <span>Product engineering</span>
+        </div>
+        <div class="stat">
+          <strong>EU</strong>
+          <span>Alsdorf, Germany</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="kontakt">
+    <div class="shell contact-grid">
+      <div class="reveal">
+        <div class="kicker">Contact</div>
+        <h2>Tell us about your next idea.</h2>
+        <p class="sec-intro">Questions about a product, a project or a potential partnership? Get in touch.</p>
+        <div class="contact-detail">
+          <strong>EMAIL</strong>
+          <a href="mailto:contact@wksolutions.app">contact@wksolutions.app</a>
+        </div>
+        <div class="contact-detail"><strong>LOCATION</strong>Alsdorf, Germany</div>
+        <div class="contact-detail"><strong>RESPONSE TIME</strong>Usually within 24 hours</div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-form-box reveal">
+          <form action="/api/contact" id="contactForm" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First name <span aria-label="required">*</span></label>
+                <input aria-required="true" autocomplete="given-name" id="fname" aria-describedby="fname-error" name="firstName" placeholder="John" required="" type="text" data-error="Please enter your first name." minlength="2">
+                <span aria-live="polite" class="field-error" id="fname-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last name <span aria-label="required">*</span></label>
+                <input aria-required="true" autocomplete="family-name" id="lname" aria-describedby="lname-error" name="lastName" placeholder="Doe" required="" type="text" data-error="Please enter your last name." minlength="2">
+                <span aria-live="polite" class="field-error" id="lname-error" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email address <span aria-label="required">*</span></label>
+              <input aria-required="true" autocomplete="email" id="email" aria-describedby="email-error" name="email" placeholder="john@example.com" required="" type="email" data-error="Please enter a valid email address." pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}">
+              <span aria-live="polite" class="field-error" id="email-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input autocomplete="organization" id="company" name="company" placeholder="Example Ltd. (optional)" type="text">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject <span aria-label="required">*</span></label>
+              <select aria-required="true" id="subject" aria-describedby="subject-error" name="subject" required="" data-error="Please choose a subject.">
+                <option disabled selected value="">Please select …</option>
+                <option value="SaaS-Entwicklung">SaaS development</option>
+                <option value="IT-Dienstleistung">IT services</option>
+                <option value="Immo Analyzer Feedback">Immo Analyzer – feedback</option>
+                <option value="SolarDim Pro Feedback">SolarDim Pro – feedback</option>
+                <option value="School Management System">School Management System – information</option>
+                <option value="Kooperation">Partnership enquiry</option>
+                <option value="Sonstiges">Other</option>
+              </select>
+              <span aria-live="polite" class="field-error" id="subject-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span aria-label="required">*</span></label>
+              <textarea aria-required="true" id="message" aria-describedby="message-error" name="message" placeholder="Briefly describe your request …" required="" data-error="Please write a message of at least 10 characters." minlength="10"></textarea>
+              <span aria-live="polite" class="field-error" id="message-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <input aria-required="true" id="privacy" aria-describedby="privacy-error" name="privacy" required="" type="checkbox" data-error="Please confirm the privacy policy.">
+              <label for="privacy" class="privacy-label">I have read the <a href="datenschutz-en.html" rel="noopener" target="_blank">privacy policy</a> and agree to the processing of my data to handle my request. <span aria-label="required">*</span></label>
+              <span aria-live="polite" class="field-error" id="privacy-error" role="alert"></span>
+            </div>
+            <button class="btn-submit" id="submitBtn" type="submit" data-sending="Sending…">Send message</button>
+          </form>
+          <div aria-live="polite" class="form-success" id="formSuccess" role="status">
+            <div aria-hidden="true" class="success-icon">✓</div>
+            <h3>Thank you!</h3>
+            <p>Your message has been sent successfully. We will get back to you shortly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-  /* ── Cookie manager ── */
-  var CONSENT_KEY = 'wk-cookie-consent';
-  var banner = document.getElementById('cookieBanner');
-  var reopen = document.getElementById('cbReopen');
+<footer>
+  <p>© <span id="year">2027</span> WK Solutions. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="impressum-en.html">Legal notice</a>
+    <a href="datenschutz-en.html">Privacy</a>
+    <a href="agb-en.html">General terms</a>
+    <a href="terms-en.html">Terms of use</a>
+    <a href="cookie-richtlinie-en.html">Cookies</a>
+    <a href="data-deletion-en.html">Data deletion</a>
+    <button aria-label="Open cookie settings again" class="cb-reopen" id="cbReopen" type="button" hidden>Cookie settings</button>
+  </div>
+</footer>
 
-  function readConsent() {
-    try { return JSON.parse(localStorage.getItem(CONSENT_KEY)); }
-    catch (e) { return null; }
-  }
-  function writeConsent(obj) {
-    try { localStorage.setItem(CONSENT_KEY, JSON.stringify(obj)); } catch (e) {}
-  }
-  function currentSelection() {
-    return {
-      essential: true,
-      analytics: document.getElementById('cb-analytics').checked,
-      marketing: document.getElementById('cb-marketing').checked,
-      preferences: document.getElementById('cb-preferences').checked,
-      ts: new Date().toISOString()
-    };
-  }
-  function applyChecks(consent) {
-    document.getElementById('cb-analytics').checked = !!consent.analytics;
-    document.getElementById('cb-marketing').checked = !!consent.marketing;
-    document.getElementById('cb-preferences').checked = !!consent.preferences;
-  }
-
-  window.cookieManager = {
-    openBanner: function () {
-      banner.classList.add('show');
-      reopen.style.display = 'none';
-    },
-    closeBanner: function () {
-      banner.classList.remove('show');
-      reopen.style.display = '';
-    },
-    acceptAll: function () {
-      document.getElementById('cb-analytics').checked = true;
-      document.getElementById('cb-marketing').checked = true;
-      document.getElementById('cb-preferences').checked = true;
-      writeConsent(currentSelection());
-      window.cookieManager.closeBanner();
-    },
-    declineAll: function () {
-      document.getElementById('cb-analytics').checked = false;
-      document.getElementById('cb-marketing').checked = false;
-      document.getElementById('cb-preferences').checked = false;
-      writeConsent(currentSelection());
-      window.cookieManager.closeBanner();
-    },
-    saveSelection: function () {
-      writeConsent(currentSelection());
-      window.cookieManager.closeBanner();
-    }
-  };
-
-  var consent = readConsent();
-  if (consent) { applyChecks(consent); reopen.style.display = ''; }
-  else { window.cookieManager.openBanner(); }
-})();
-</script>
-<script>
-(function () {
-  'use strict';
-
-  /* ── Year in footer ── */
-  var y = document.getElementById('year');
-  if (y) y.textContent = new Date().getFullYear();
-
-  /* ── Mobile menu ── */
-  var burger = document.getElementById('navBurger');
-  var menu = document.getElementById('mobileMenu');
-  if (burger && menu) {
-    burger.addEventListener('click', function () {
-      var open = menu.classList.toggle('open');
-      burger.textContent = open ? '✕' : '☰';
-      burger.setAttribute('aria-expanded', open);
-      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    });
-    menu.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () {
-        menu.classList.remove('open');
-        burger.textContent = '☰';
-        burger.setAttribute('aria-expanded', 'false');
-        burger.setAttribute('aria-label', 'Open menu');
-      });
-    });
-  }
-
-  /* ── Scroll-Reveal ── */
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-  } else {
-    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
-  }
-
-  /* ── Contact form: validation + send with fallback ── */
-  var form = document.getElementById('contactForm');
-  if (!form) return;
-  document.querySelectorAll('[data-contact-subject]').forEach(function (link) {
-    link.addEventListener('click', function () {
-      form.elements.subject.value = link.getAttribute('data-contact-subject');
-    });
-  });
-  var successBox = document.getElementById('formSuccess');
-  var submitBtn = document.getElementById('submitBtn');
-
-  function setError(id, msg) {
-    var el = document.getElementById(id + '-error');
-    if (el) el.textContent = msg || '';
-  }
-  function validate() {
-    var ok = true;
-    var checks = [
-      ['fname', function (v) { return v.trim().length >= 2; }, 'Please enter your first name.'],
-      ['lname', function (v) { return v.trim().length >= 2; }, 'Please enter your last name.'],
-      ['email', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); }, 'Please enter a valid email address.'],
-      ['subject', function (v) { return v !== ''; }, 'Please choose a subject.'],
-      ['message', function (v) { return v.trim().length >= 10; }, 'Please write a message of at least 10 characters.']
-    ];
-    checks.forEach(function (c) {
-      var field = document.getElementById(c[0]);
-      var valid = c[1](field.value);
-      setError(c[0], valid ? '' : c[2]);
-      if (!valid) ok = false;
-    });
-    var privacy = document.getElementById('privacy');
-    if (!privacy.checked) { setError('privacy', 'Please confirm the privacy policy.'); ok = false; }
-    else { setError('privacy', ''); }
-    return ok;
-  }
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (!validate()) return;
-
-    var data = {
-      firstName: form.fname.value.trim(),
-      lastName: form.lname.value.trim(),
-      email: form.email.value.trim(),
-      company: form.company.value.trim(),
-      subject: form.subject.value,
-      message: form.message.value.trim()
-    };
-
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Sending …';
-
-    fetch(form.action, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data)
-    }).then(function (res) {
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      successBox.classList.add('show');
-      form.style.display = 'none';
-    }).catch(function () {
-      /* Fallback: open the email client if no backend is reachable */
-      var body = 'Name: ' + data.firstName + ' ' + data.lastName +
-        '\nEmail: ' + data.email +
-        (data.company ? '\nCompany: ' + data.company : '') +
-        '\nSubject: ' + data.subject +
-        '\n\n' + data.message;
-      window.location.href = 'mailto:contact@wksolutions.app?subject=' +
-        encodeURIComponent('[Website] ' + data.subject) +
-        '&body=' + encodeURIComponent(body);
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Send message';
-    });
-  });
-})();
-</script></body></html>
+<dialog aria-labelledby="cookie-title" id="cookieBanner">
+  <form method="dialog">
+    <div class="cb-top">
+      <div>
+        <div class="cb-title" id="cookie-title">Cookie settings</div>
+        <div class="cb-text">This website uses cookies for analytics and essential functions. See our <a href="cookie-richtlinie-en.html">cookie policy</a> for details.</div>
+      </div>
+      <button autofocus aria-label="Close cookie banner" class="cb-close" value="close">✕</button>
+    </div>
+    <div class="cb-categories">
+      <div class="cb-cat cb-cat-required">
+        <input checked disabled id="cb-essential" type="checkbox">
+        <label class="cb-cat-label" for="cb-essential">Essential <span class="cb-cat-sub">Required</span></label>
+      </div>
+      <div class="cb-cat">
+        <input id="cb-analytics" type="checkbox">
+        <label class="cb-cat-label" for="cb-analytics">Analytics <span class="cb-cat-sub">Optional</span></label>
+      </div>
+      <div class="cb-cat">
+        <input id="cb-marketing" type="checkbox">
+        <label class="cb-cat-label" for="cb-marketing">Marketing <span class="cb-cat-sub">Optional</span></label>
+      </div>
+      <div class="cb-cat">
+        <input id="cb-preferences" type="checkbox">
+        <label class="cb-cat-label" for="cb-preferences">Preferences <span class="cb-cat-sub">Optional</span></label>
+      </div>
+    </div>
+    <div class="cb-actions">
+      <button class="cb-btn cb-btn-accept" value="all">Accept all</button>
+      <button class="cb-btn" value="save">Save settings</button>
+      <button class="cb-btn" value="essential">Essential only</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>
